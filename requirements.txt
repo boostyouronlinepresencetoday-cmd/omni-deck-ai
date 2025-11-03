@@ -1,0 +1,5 @@
+flask
+flask-cors
+PyPDF2
+python-pptx
+openai>=1.0.0
